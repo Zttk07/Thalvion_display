@@ -1,114 +1,27 @@
 title: Root Scene
 new-page: true
-set-bg: img/autumnia_map.png
-go-to: post_event if started = 1; start_menu_2 if started = 0
+go-to: start_menu_2
 
 
 @start_menu_2
 new-page: true
-go-to: rfa_take_over
+go-to: start_menu
 on-arrival:{!
+    // ------------------------------------------------------------------
+    // HOUSE OF ASSEMBLY DATA - edit this block to update the display.
+    // One seat per elected MP (assembly elected 17 July 2026).
+    // position: 'Government' | 'Toleration' | 'Opposition'
+    // delegates: how many MPs from the party vote as a bloc (0 = default 1)
+    // ------------------------------------------------------------------
     window._parliament_data = [
-        { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Democratic Presidentialism', hex: '#FF8000', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
-        { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'ClassSocDem, Artists, Moderators', hex: '#225361', seats: 99, position: 'Toleration', delegates: 0, votes: 13 },
-        { id: 'pap', acronym: 'PAP', name: 'People\'s Action Party', ideology: 'Anti-AI, Modding', hex: '#2C57A8', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
-        { id: 'uir', acronym: 'UIR', name: 'Union for Islamic Revolution', ideology: 'Islamic Socialism', hex: '#0A3B23', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
-        { id: 'larp', acronym: 'LARP', name: 'Labor and Action Revolutionary Party', ideology: 'Marxism, Socialism, Anarchism', hex: '#BF2824', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Revolutionary Maoism', hex: '#D82E0F', seats: 30, position: 'Toleration', delegates: 0, votes: 4 },
-        { id: 'jnef', acronym: 'JNEF', name: 'Joukius Nationale Einheitsfront', ideology: 'Joukism', hex: '#443D44', seats: 68, position: 'Toleration', delegates: 0, votes: 9 },
-        { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheintsfront', ideology: 'Big-tent Schleicherism, Joukism', hex: '#667075', seats: 274, position: 'Toleration', delegates: 0, votes: 36 },
-        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Beer', hex: '#E6B81A', seats: 106, position: 'Toleration', delegates: 0, votes: 14 },
-        { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Religious Fanaticism', hex: '#4D3466', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
-        { id: 'mp', acronym: 'MP', name: 'Mystery Party', ideology: 'Mysteryisms (Esoteric, classical)', hex: '#C5CFD6', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
-        { id: 'kautfur', acronym: 'KautFur', name: 'Kautskyist-Abstentionist Autumnian Party for the Dictatorship of the Furry-class', ideology: 'Furry-interests', hex: '#D49B6A', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
-        { id: 'jp', acronym: 'JP', name: 'Juro\'s Party', ideology: 'Marxism-Juroism', hex: '#346338', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'ppz', acronym: 'PPZ', name: 'Party of Popular Zeal', ideology: 'Populism', hex: '#5E0A80', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'sp', acronym: 'SP', name: 'Science Party', ideology: 'Scientific Socialism', hex: '#008080', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
-        { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-nation Conservatism', hex: '#009EFF', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
-        { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
-        { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 53, position: 'Toleration', delegates: 0, votes: 7 },
-        { id: 'acop', acronym: 'ACoP', name: 'Agrarian and Co-operative Party', ideology: 'Council Communism', hex: '#015307', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
-        { id: 'bhefs', acronym: 'BHEFS', name: 'Basic Human Empathy For Socialism', ideology: 'Pacifism, Big-tent Leftism', hex: '#fc53a8 ', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'The Widest Tent', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
+        { id: 'blues', acronym: 'Blues', name: 'The Blues', ideology: 'Unspecified', hex: '#2F6FDE', seats: 4, position: 'Toleration', delegates: 0,
+          members: ['Xgames', 'Zttk', 'Soyuz', 'James'] },
+        { id: 'greens', acronym: 'Greens', name: 'The Greens', ideology: 'Green politics', hex: '#2E9E4F', seats: 2, position: 'Toleration', delegates: 0,
+          members: ['Itto', 'Bjoern'] },
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'No party', hex: '#808080', seats: 3, position: 'Toleration', delegates: 0,
+          members: ['Juan', 'Peter', 'Yellowdog'] }
     ];
 
-    window._paramilitary_data = [
-        { id: 'fb', name: 'Frontbeweging', shortname: 'FB', size: '100,000', militancy: 'Medium', loyalty: 'Flanders and its people', leader: 'Habaja' },
-        { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '3,000', militancy: 'High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
-        { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '25,000', militancy: 'Medium', loyalty: 'RCP', leader: 'Unknown' },
-        { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '85,000', militancy: 'Really High', loyalty: 'LARP', leader: 'Commissar Populus Gayatus' },
-        { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '300,000', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
-        { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '50,000', militancy: 'High', loyalty: 'De facto ANEF', leader: 'Berislav Rostovic' },
-        { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'PAP', leader: 'Communist45' },
-        { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '250,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
-        { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
-        { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },
-        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
-        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
-        { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
-        { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
-        { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
-        { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Commissar Populus Gayatus' },
-        { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
-        { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'High', loyalty: 'JNEF', leader: 'Jouk' },
-        { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },
-        { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
-        { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '75,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
-        { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
-        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
-        { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
-        { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
-        { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
-        { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
-        { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
-        { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
-        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '1000', militancy: 'Low', loyalty: 'BHEFS', leader: 'Havera Har' },
-        { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
-    ];
-
-    Q.revolt_sides = {
-        // RFA
-        'LAA': 'rfa',
-        'RGC': 'rfa',
-        'KC': 'rfa',
-        'IRFB': 'rfa',
-        'ANW': 'rfa',
-        'ZVC': 'rfa',
-        'LCLL': 'rfa',
-        'SFOS': 'rfa',
-        'AEP': 'rfa',
-        'UCLSWLLAC': 'rfa',
-        'ASMPPO': 'rfa',
-        'DDF': 'rfa',
-        'FWB': 'rfa',
-        'BOV': 'rfa',
-        'HPM': 'rfa',
-
-        // Loyalists
-        'BWT': 'loyalist',
-        'LB': 'loyalist',
-        'FD': 'loyalist',
-        'ADD': 'loyalist',
-        'GB': 'loyalist',
-        'MDL': 'loyalist',
-
-        // 3rd Republic
-        'HbstK': 'third_republic',
-        'LEJJA': 'third_republic',
-
-        // United Front of Italy
-
-        // Neutralists
-        'AA': 'neutral',
-        'AB': 'neutral',
-        'AEGIS': 'neutral',
-        'EaPC': 'neutral',
-        'IRGC': 'neutral',
-        'JSDL': 'neutral',
-        'FB': 'neutral',
-        'GEU': 'neutral'
-    };
     if (window._parliament_data && window._parliament_data.length) {
         window._parliament_data.sort(function(a, b) {
             if (a.id === 'ind' && b.id === 'ind') return 0;
@@ -124,68 +37,26 @@ on-arrival:{!
         window._parliData = _newData;
     }
 
-    if (window._paramilitary_data && window._paramilitary_data.length) {
-        function parseParamilitarySize(val) {
-            if (typeof val === 'number') return val;
-            if (!val) return 0;
-            var match = String(val).replace(/,/g, '').match(/(\d+(?:\.\d+)?)(?:\s*(k|thousand)\b)?/i);
-            if (!match) return 0;
-            var num = parseFloat(match[1]);
-            if (match[2]) num *= 1000;
-            return num;
-        }
-
-        window._paramilitary_data.sort(function(a, b) {
-            var diff = parseParamilitarySize(b.size) - parseParamilitarySize(a.size);
-            if (diff !== 0) return diff;
-            return (a.name || '').localeCompare(b.name || '');
+    if (typeof tooltipList !== 'undefined' && window._parliament_data) {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !tooltipList.some(function(t) { return t.searchString === p.acronym; })) {
+                tooltipList.push({
+                    searchString: p.acronym,
+                    explanationText: p.name + "<br><br>" + p.ideology
+                });
+            }
         });
     }
 
-    if (typeof tooltipList !== 'undefined') {
-        if (window._parliament_data) {
-            window._parliament_data.forEach(function(p) {
-                if (p.acronym && !tooltipList.some(function(t) { return t.searchString === p.acronym; })) {
-                    tooltipList.push({
-                        searchString: p.acronym,
-                        explanationText: p.name + "<br><br>" + p.ideology
-                    });
-                }
-            });
-        }
-        if (window._paramilitary_data) {
-            window._paramilitary_data.forEach(function(p) {
-                if (p.shortname && !tooltipList.some(function(t) { return t.searchString === p.shortname; })) {
-                    tooltipList.push({
-                        searchString: p.shortname,
-                        explanationText: p.name + "<br><br>Leader: " + p.leader + "<br>Loyalty: " + p.loyalty
-                    });
-                }
-            });
-        }
-    }
-
-    if (typeof colourList !== 'undefined') {
-        if (window._parliament_data) {
-            window._parliament_data.forEach(function(p) {
-                if (p.acronym && !colourList.some(function(c) { return c.word === p.acronym; })) {
-                    colourList.push({
-                        word: p.acronym,
-                        style: "color: " + p.hex + "; font-weight: bold;"
-                    });
-                }
-            });
-        }
-        if (window._paramilitary_data) {
-            window._paramilitary_data.forEach(function(p) {
-                if (p.shortname && !colourList.some(function(c) { return c.word === p.shortname; })) {
-                    colourList.push({
-                        word: p.shortname,
-                        style: "color: #000000; font-weight: bold;"
-                    });
-                }
-            });
-        }
+    if (typeof colourList !== 'undefined' && window._parliament_data) {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !colourList.some(function(c) { return c.word === p.acronym; })) {
+                colourList.push({
+                    word: p.acronym,
+                    style: "color: " + p.hex + "; font-weight: bold;"
+                });
+            }
+        });
     }
 
     if (typeof document !== 'undefined' && window._parliament_data) {
@@ -202,399 +73,8 @@ on-arrival:{!
         }
     }
 
+    // Set to 1 while an election is running to hide the chamber.
     Q.elections_ongoing = 0;
+    // Set to 0 to hide the motion calculator.
     Q.enable_voting = 1;
-    Q.elections_banner_text = "VOTING OVER - AWAITING FINAL VOTE TALLY";
-
-
-    Q.revolt_provinces = {
-    //0-RFA, 1-ANEG, 2-Third Republic, 3-Italian Front
-    daskapital: {
-        name: 'Das Kapital',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 20000 },
-            { name: 'RGC', strength: 11336 },
-            { name: 'ANW', strength: 45000 },
-            { name: 'IRFB', strength: 12000 },
-            { name: 'LCLL', strength: 3500 },
-            { name: 'SFOS', strength: 20000 },
-            { name: 'KC', strength: 20000 },
-            { name: 'Armed forces', strength: 22000 }
-        ],
-        loyalist: [
-            { name: 'LEJJA', strength: 20 },
-            { name: 'ASMPPO', strength: 1000 },
-            { name: 'FD', strength: 15000 },
-            { name: 'LB', strength: 7000 },
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 12000 },
-            { name: 'GEU', strength: 3000 },
-        ]
-    },
-    nordpreuben_west: {
-        name: 'West Nordpreußen',
-        control: 0.0,
-        rfa: [
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 50000 },
-            { name: 'Armed forces', strength: 20000 },
-            { name: 'DDF', strength: 300000 },
-            { name: 'FD', strength: 25000 },
-            { name: 'LB', strength: 3000 },
-        ],
-        rfa: [
-            { name: 'LAA', strength: 250000 },
-            { name: 'RGC', strength: 100000 },
-            { name: 'IRFB', strength: 16000 },
-            { name: 'SFOS', strength: 80000 },
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 4000 },
-        ]
-    },
-    nordpreuben_east: {
-        name: 'East Nordpreußen',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 25000 },
-            { name: 'RGC', strength: 90000 },
-            { name: 'ANW', strength: 30000 },
-            { name: 'IRFB', strength: 16000 },
-            { name: 'SFOS', strength: 80000 },
-            { name: 'Armed forces', strength: 11000 }
-        ],
-        loyalist: [
-            { name: 'HPM', strength: 3000 },
-            { name: 'DDF', strength: 200000 },
-
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 4000 },
-        ]
-    },
-    southdaneland: {
-        name: 'South Daneland',
-        control: 0.0,
-        rfa: [
-            { name: 'RGC', strength: 12333 },
-            { name: 'ANW', strength: 2500 },
-            { name: 'KC', strength: 12000 },
-            { name: 'Armed forces', strength: 10000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 9000 },
-            { name: 'Armed forces', strength: 7000 },
-            { name: 'HPM', strength: 1500 },
-            { name: 'FD', strength: 3000 },
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 2000 },
-        ]
-    },
-    flemland_north: {
-        name: 'North Flemland',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 500 },
-            { name: 'RGC', strength: 2333 },
-            { name: 'IRFB', strength: 200 },
-            { name: 'ANW', strength: 3000 },
-            { name: 'LCLL', strength: 300 },
-            { name: 'Armed forces', strength: 1000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 50000 },
-            { name: 'Armed forces', strength: 4000 },
-            { name: 'FD', strength: 15000 },
-            { name: 'FWB', strength: 197000 },
-            { name: 'HPM', strength: 3500 },
-            { name: 'LB', strength: 4000 }
-        ],
-        neutral: [
-            { name: 'FB', strength: 85000 },
-            { name: 'IRGC', strength: 6000 },
-        ]
-    },
-    flemland_south: {
-        name: 'South Flemland',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 4500 },
-            { name: 'RGC', strength: 9000 },
-            { name: 'IRFB', strength: 1800 },
-            { name: 'ANW', strength: 12000 },
-            { name: 'LCLL', strength: 1700 },
-            { name: 'Armed forces', strength: 10000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 60000 },
-            { name: 'Armed forces', strength: 7000 },
-            { name: 'FD', strength: 10000 },
-            { name: 'FWB', strength: 60000 },
-            { name: 'HPM', strength: 1500 },
-            { name: 'LB', strength: 2000 }
-        ],
-        neutral: [
-            { name: 'FB', strength: 15000 },
-            { name: 'MDL', strength: 2500 },
-            { name: 'IRGC', strength: 4000 },
-        ]
-    },
-    francia: {
-        name: 'Francia',
-        control: 0.0,
-        rfa: [
-            { name: 'RGC', strength: 11333 },
-            { name: 'ANW', strength: 65000 },
-            { name: 'KC', strength: 4000 },
-            { name: 'IRFB', strength: 10000 },
-            { name: 'LCLL', strength: 2500 },
-            { name: 'Armed forces', strength: 73250 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 5000 },
-            { name: 'FD', strength: 10000 },
-            { name: 'Armed forces', strength: 250 },
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 5000 },
-            { name: 'MDL', strength: 2500 },
-            { name: 'EaPC', strength: 1000 },
-            { name: 'GEU', strength: 2000 }
-        ]
-    },
-    badland: {
-        name: 'Badland',
-        control: 0.0,
-        rfa: [
-            { name: 'RGC', strength: 60000 },
-            { name: 'ANW', strength: 45000 },
-            { name: 'ZVC', strength: 87000 },
-            { name: 'IRFB', strength: 18000 },
-            { name: 'LCLL', strength: 2000 },
-            { name: 'Armed forces', strength: 11000 }
-        ],
-        loyalist: [
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 12000 },
-        ]
-    },
-    swissen: {
-        name: 'Swissen',
-        control: 1,
-        rfa: [
-            { name: 'RGC', strength: 11333 },
-            { name: 'ANW', strength: 2000 },
-            { name: 'KC', strength: 3000 },
-            { name: 'Armed forces', strength: 11000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 10000 },
-            { name: 'HPM', strength: 2000 },
-            { name: 'FD', strength: 35000 },
-            { name: 'Armed forces', strength: 11000 }
-        ],
-        neutral: [
-        ]
-    },
-    polk_west: {
-        name: 'West Polk',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 21000 },
-            { name: 'RGC', strength: 8333 },
-            { name: 'ANW', strength: 40000 },
-            { name: 'IRFB', strength: 4500 },
-            { name: 'Armed forces', strength: 54500 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 6000 },
-        ],
-        neutral: [
-            { name: 'JSDL', strength: 10500 },
-            { name: 'GEU', strength: 1500 }
-        ]
-    },
-    polk_east: {
-        name: 'East Polk',
-        control: 0.0,
-        rfa: [
-            { name: 'LAA', strength: 10000 },
-            { name: 'RGC', strength: 3000 },
-            { name: 'ANW', strength: 15000 },
-            { name: 'IRFB', strength: 1500 },
-            { name: 'Armed forces', strength: 13000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 1000 },
-            { name: 'DDF', strength: 150000 },
-            { name: 'Armed forces', strength: 5000 }
-        ],
-        neutral: [
-            { name: 'JSDL', strength: 5500 },
-            { name: 'GEU', strength: 1500 }
-        ]
-    },
-    bayer_north: {
-        name: 'North Bayer',
-        control: 1,
-        rfa: [
-            { name: 'LAA', strength: 13000 },
-            { name: 'RGC', strength: 7333 },
-            { name: 'ANW', strength: 3000 },
-            { name: 'KC', strength: 6000 },
-            { name: 'UCLSWLLAC', strength: 35000 },
-            { name: 'Armed forces', strength: 5500 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 4000 },
-            { name: 'BWT', strength: 80000 },
-            { name: 'FD', strength: 15000 },
-            { name: 'Armed forces', strength: 5000 }
-        ],
-        neutral: [
-            { name: 'AA', strength: 125000 },
-        ]
-    },
-    bayer_south: {
-        name: 'South Bayer',
-        control: 1,
-        rfa: [
-            { name: 'LAA', strength: 7000 },
-            { name: 'RGC', strength: 4000 },
-            { name: 'ANW', strength: 2000 },
-            { name: 'KC', strength: 14000 },
-            { name: 'Armed forces', strength: 5500 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 6000 },
-            { name: 'BOV', strength: 5000 },
-            { name: 'BWT', strength: 75000 },
-            { name: 'FD', strength: 25000 },
-            { name: 'Armed forces', strength: 6000 }
-        ],
-        neutral: [
-            { name: 'AA', strength: 26000 },
-        ]
-    },
-    hungry_west: {
-        name: 'West Hungry',
-        control: 2,
-        third_republic: [
-            { name: 'HbstK', strength: 48250 },
-        ],
-        rfa: [
-            { name: 'LAA', strength: 7000 },
-            { name: 'RGC', strength: 3333 },
-            { name: 'ANW', strength: 6000 },
-            { name: 'KC', strength: 5000 },
-            { name: 'IRFB', strength: 2500 },
-            { name: 'AEP', strength: 7000 },
-            { name: 'Armed forces', strength: 3000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 7000 },
-            { name: 'Armed forces', strength: 6000 },
-            { name: 'HPM', strength: 2000 }
-        ],
-        neutral: [
-            { name: 'IRGC', strength: 1500 }
-        ]
-    },
-    hungry_east: {
-        name: 'East Hungry',
-        control: 2,
-        rfa: [
-            { name: 'LAA', strength: 5000 },
-            { name: 'RGC', strength: 6000 },
-            { name: 'ANW', strength: 7000 },
-            { name: 'KC', strength: 1500 },
-            { name: 'IRFB', strength: 1500 },
-            { name: 'Armed forces', strength: 3000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 3000 },
-            { name: 'Armed forces', strength: 5000 },
-            { name: 'DDF', strength: 150000 },
-            { name: 'HPM', strength: 1000 }
-        ],
-        neutral: [
-            { name: 'HbstK', strength: 59250 },
-            { name: 'IRGC', strength: 2500 }
-        ]
-    },
-    italia_north: {
-        name: 'North Italia',
-        control: 0.0,
-        rfa: [
-            { name: 'RGC', strength: 8000 },
-            { name: 'ANW', strength: 28000 },
-            { name: 'KC', strength: 16000 },
-            { name: 'IRFB', strength: 5000 },
-            { name: 'Armed forces', strength: 23250 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 6000 },
-            { name: 'HPM', strength: 1000 },
-            { name: 'Armed forces', strength: 30000 }
-        ],
-        neutral: [
-            { name: 'MDL', strength: 15500 },
-            { name: 'GB', strength: 13000 },
-            { name: 'GEU', strength: 1800 }
-        ]
-    },
-    italia_south: {
-        name: 'South Italia',
-        control: 0.0,
-        rfa: [
-            { name: 'RGC', strength: 3333 },
-            { name: 'ANW', strength: 12000 },
-            { name: 'KC', strength: 9000 },
-            { name: 'IRFB', strength: 2000 },
-            { name: 'Armed forces', strength: 9000 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 2000 },
-            { name: 'HPM', strength: 500 },
-            { name: 'Armed forces', strength: 11250 }
-        ],
-        neutral: [
-            { name: 'GB', strength: 7000 },
-            { name: 'MDL', strength: 1500 },
-            { name: 'ADD', strength: 1098 },
-            { name: 'GEU', strength: 700 }
-        ]
-    },
-    viento: {
-        name: 'Viento',
-        control: 1,
-        rfa: [
-            { name: 'RGC', strength: 11333 },
-            { name: 'ANW', strength: 10000 },
-            { name: 'KC', strength: 5000 },
-            { name: 'LCLL', strength: 3000 },
-            { name: 'Armed forces', strength: 41250 }
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 10000 },
-            { name: 'Armed forces', strength: 41250 },
-            { name: 'BOV', strength: 18000 },
-        ],
-        neutral: [
-            { name: 'AB', strength: 150000 },
-            { name: 'ADD', strength: 15936 },
-            { name: 'AEGIS', strength: 132000 },
-            { name: 'IRGC', strength: 2000 },
-            { name: 'MDL', strength: 16500 },
-            { name: 'GEU', strength: 2500 }
-        ]
-    }
-};
 !}
-
-

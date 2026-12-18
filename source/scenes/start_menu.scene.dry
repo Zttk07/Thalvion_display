@@ -15,45 +15,8 @@ on-arrival: {!
     });
     window._parliData = _newData;
 
-    if (window._paramilitary_data && window._paramilitary_data.length) {
-        function parseParamilitarySize(val) {
-            if (typeof val === 'number') return val;
-            if (!val) return 0;
-            var match = String(val).replace(/,/g, '').match(/(\d+(?:\.\d+)?)(?:\s*(k|thousand)\b)?/i);
-            if (!match) return 0;
-            var num = parseFloat(match[1]);
-            if (match[2]) num *= 1000;
-            return num;
-        }
 
-        window._paramilitary_data.sort(function(a, b) {
-            var diff = parseParamilitarySize(b.size) - parseParamilitarySize(a.size);
-            if (diff !== 0) return diff;
-            return (a.name || '').localeCompare(b.name || '');
-        });
-    }
 
-    if (typeof tooltipList !== 'undefined' && window._paramilitary_data) {
-        window._paramilitary_data.forEach(function(p) {
-            if (p.shortname && !tooltipList.some(function(t) { return t.searchString === p.shortname; })) {
-                tooltipList.push({
-                    searchString: p.shortname,
-                    explanationText: p.name + "<br><br>Leader: " + p.leader + "<br>Loyalty: " + p.loyalty
-                });
-            }
-        });
-    }
-
-    if (typeof colourList !== 'undefined' && window._paramilitary_data) {
-        window._paramilitary_data.forEach(function(p) {
-            if (p.shortname && !colourList.some(function(c) { return c.word === p.shortname; })) {
-                colourList.push({
-                    word: p.shortname,
-                    style: "color: #000000; font-weight: bold;"
-                });
-            }
-        });
-    }
 
     window._includeAllSeats = false;
 
@@ -134,7 +97,7 @@ on-display: {!
             html += '<tr>' +
                     '<th style="text-align: left; padding-right: 15px;">Party</th>' +
                     '<th style="text-align: left; padding-right: 15px;">Ideology</th>' +
-                    '<th style="text-align: center; padding-right: 15px;">Votes</th>' +
+                    '<th style="text-align: center; padding-right: 15px;">Members</th>' +
                     '<th style="text-align: center; padding-right: 15px;">Seats</th>' +
                     '<th style="text-align: center; padding-right: 15px;">Pos.</th>' +
                     '<th style="text-align: center;">Del.</th>' +
@@ -143,7 +106,7 @@ on-display: {!
                 html += '<tr>';
                 html += '<td style="padding-right: 15px; white-space: nowrap;"><span style="display: inline-block; width: 10px; height: 10px; background-color: ' + p.hex + '; border: 1px solid var(--border-color); margin-right: 6px; vertical-align: middle;"></span>' + p.acronym + '</td>';
                 html += '<td style="padding-right: 15px;">' + p.ideology + '</td>';
-                html += '<td style="text-align: center; padding-right: 15px;">' + p.votes + '</td>';
+                html += '<td style="padding-right: 15px;">' + (p.members || []).join(', ') + '</td>';
                 html += '<td style="text-align: center; padding-right: 15px;">' + p.seats + '</td>';
                 html += '<td style="text-align: center; padding-right: 15px;">' + p.position + '</td>';
                 html += '<td style="text-align: center;">' + p.delegates + '</td>';
@@ -339,7 +302,7 @@ on-display: {!
     }, 150);
 !}
 
-= Volkstag
+= House of Assembly
 
 {!<div id="volkstag_container">
 <svg id="main_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>

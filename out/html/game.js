@@ -280,7 +280,7 @@ window.renderNationalList = function() {
   window.onNewPage = function() {
     var scene = window.dendryUI.dendryEngine.state.sceneId;
     if (scene != 'root' && !window.justLoaded) {
-        window.dendryUI.autosave();
+        try { window.dendryUI.autosave(); } catch (e) { /* save-slot UI is not present in this display */ }
     }
     if (window.justLoaded) {
         window.justLoaded = false;
@@ -430,7 +430,7 @@ window.updateSidebarRight = function() {
 
   window.onload = function() {
     window.dendryUI.toggle_audio(false);
-    AudioManager.init();
+    if (typeof AudioManager !== 'undefined') { AudioManager.init(); }
     window.updateElectionBanner();
     window.dendryUI.loadSettings({show_portraits: false});
     window.statusTab = "status";

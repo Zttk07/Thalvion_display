@@ -1,22 +1,14 @@
 {
-  "name": " sri_lanka_election_archive",
+  "name": "thalvion_display",
   "version": "0.11.1",
-  "description": "Building the game:",
+  "description": "Thalvion House of Assembly display, adapted from Volkstag Display by Communist45.",
   "main": "out/html/index.html",
   "scripts": {
     "dendrynexus": "dendrynexus"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://aucchen@github.com/aucchen/social_democracy_alternate_history.git"
-  },
   "keywords": [],
-  "author": "Autumn Chen",
+  "author": "",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/aucchen/social_democracy_alternate_history/issues"
-  },
-  "homepage": "https://github.com/aucchen/social_democracy_alternate_history",
   "dependencies": {
     "dendrynexus": "github:aucchen/dendrynexus",
     "parliament-svg": "^3.0.0"

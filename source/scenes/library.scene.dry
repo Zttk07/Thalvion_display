@@ -1,10 +1,49 @@
-title: library
+title: Constitution
 new-page: true
 
-= Constitution of the Republic of Red Autumnia
+= Constitution of the Federated Commonwealths of Thalvion
 
-¯\_(ツ)_/¯
+*Adopted by Parliament, ratified by the people and the Crown, and approved in 2026. Written by Prince Morrisons.*
 
+= Article I: The Crown
+
+Thalvion is a constitutional monarchy. The Monarch is Head of State and Commander-in-Chief, no law takes effect without royal assent, and declarations of war or peace require the approval of the Senate. If the Monarch dies or departs permanently, the Crown passes to the 1st Prince as designated by the previous Monarch, or the Members of Parliament elect a leader. A member of the Royal Family must resign all other government roles before ascending to the throne.
+
+= Article II: Citizens
+
+There are three tiers of citizenship. **Residents** (present for two weeks) are protected by law but cannot vote or run for office. **Citizens** (active for two weeks) may vote and take part in Parliamentary processes. **Patriots**, elevated by the Emperor or commonwealth leaders for national service, may run for office, form parties and establish towns. The Bill of Rights protects freedom of speech, press and religion, the right to property, a fair trial, peaceful protest, appeal of convictions up to twice, the presumption of innocence, and the right to recall elected officials. Treason is punished by loss of citizenship and expulsion from all commonwealths.
+
+= Article III: Powers Given to the Commonwealths
+
+Each commonwealth may build its own government, provided it does not undermine the Constitution, and each commonwealth leader becomes a Senator. Commonwealths collect taxes for the federal government, enforce federal and local law, found towns, manage infrastructure and oversee local impeachments. Federal law is supreme, and disputes between commonwealths are settled by the Supreme Court or the Emperor. New commonwealths must consult the Emperor and Premier, sign the Contract of Commonwealths, and win a majority both in their own nation and in Thalvion. Commonwealths may withdraw after consulting the Emperor and Premier and winning a vote at home. State rulers cannot be Premier, an MP, or a Justice.
+
+= Article IV: The Executive Branch
+
+The Premier is Head of Government and is elected directly by the people every three months, alongside Parliament. The Premier may serve no more than two consecutive terms and may not lead a commonwealth. Removal requires a two-thirds vote of the House of Assembly, which triggers a general election. The Premier appoints ministers, who include War, Infrastructure, Economy, Foreign Affairs, Culture, Media and the Arts, Recruitment, and the Environment.
+
+= Article V: Parliament
+
+Parliament has one chamber, the House of Assembly. It is made up of elected MPs, whose number can be changed by a vote of Parliament, and the leader of each commonwealth, who holds a permanent seat. The Speaker is elected from among the MPs and votes only to break ties. All citizens may attend sessions, but only MPs may vote and introduce legislation.
+
+= Article VI: Elections and Political Parties
+
+Any patriot may form a party with at least two members, subject to approval by His Majesty. Parties may not espouse fascism, Stalinism, Maoism or Leninism. Elections for MPs are held every three months, and candidates must hold the patriot rank, have been active for two months and pay a candidacy fee. If ten or more citizens support a petition, it must be presented to Parliament for a vote.
+
+= Article VII: Justice
+
+Judicial power is vested in the Supreme Court. The Emperor appoints justices with the approval of Parliament and may remove them with Parliament's approval. Trials, except impeachment, have a jury. The court's main responsibility is to interpret and enforce the Constitution. Treason includes aiding enemies of the state, aiding a domestic revolt, or trying to overthrow the government or the monarchy, and the Emperor decides the punishment.
+
+= Article VIII: Grounds for Impeachment
+
+Officials may be impeached for treason, corruption, abuse of power or gross misconduct. Parliament holds a special session, and if it and the Emperor agree, the official is removed from office and permanently barred from federal and commonwealth office.
+
+= Article X: Amending the Constitution
+
+Amendments may be proposed by Parliament or by citizen petition. They must pass a national referendum with a two-thirds majority, then receive the Monarch's approval and be certified by the Supreme Court.
+
+= Signatories
+
+Kingdom of Illyria (Morrisons19, Sir Spuddy), Kingdom of Ro'quiria (Mr Glitch), Republic of Sanctuaria (FMRG), Lucredia (Lukas V.G.J.S.v. Akum-Cielon), Shogunate of Elskaguard (Luke Hakon).
 
 - @Back: Back.
 
@@ -12,10 +51,27 @@ new-page: true
 go-to:start_menu
 
 @Laws
+title: Laws
 new-page: true
 
-= Active Laws
+= Laws and Amendments
 
-¯\_(ツ)_/¯
+**Coy Amendment (2025).** Limits conflicts of interest: justices cannot join parties, state rulers cannot run for Premier unless they resign, and royals must adopt a neutral stance if they become King. Passed by the citizens 78%-22%.
+
+**Electoral Reform Amendment (November 2025).** Ministers may be any citizen, new MPs pay a fee, and ballots are randomized with one vote per IP. Passed 82%-18%.
+
+**Territories Act 2026.** Allows territories, claims that are too small or not proper to be commonwealths. Territories start without a commonwealth army, a voting senator, a constitution or a subordinate court.
+
+**Court Restructure Act 2026.** If the Supreme Court finds a contradiction in the Constitution it refers the matter to Parliament, which has three weeks to pass an act. If it does not, the Court may rule with the Emperor as guide.
+
+**Election Clarification Bill.** Campaigns start on the 4th of the month, three months after the last election, with polls on the 15th-18th and debates a week before. Treason convictions mean a ban from every Thalvian server, and only the Emperor can pardon.
+
+**Patriotic Works Act (September 2026).** Citizens earn Works for contributions to the nation. Crown Titles are Thalvian Patriot (8 Works, may form parties), Minor Nobility (16), Honorable Citizen (32) and Lord of Scodra (64).
+
+**State Architect Act.** Lets the Minister of Infrastructure, commonwealth leaders or the Emperor appoint State Architects to plan and build structures.
+
+**Coy (Judges Amendment) Act 2026 (proposed).** Would allow judges and justices to belong to parties and sit in the House of Assembly, as long as they do not rule with bias.
+
+**Contract of Commonwealths.** The agreement signed by nations joining or leaving. Both require a two-thirds vote in the nation and in Thalvion.
 
 - @Back: Back.

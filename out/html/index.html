@@ -4,13 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta prefix="ifiction: http://babel.ifarchive.org/protocol/iFiction/ property="ifiction:ifid" content="669975A6-97AD-4B17-AD38-1442B170156B">
-    <title>Volkstag Display - Communist45</title>
+    <title>Thalvion House of Assembly Display</title>
     <link rel="stylesheet" type="text/css" href="game.css">
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
     <script src="jquery-1.11.1.min.js"></script>
     <script src="d3.v7.min.js"></script>
     <script src="d3-parliament.js"></script>
-    <script src="d3-linegraph.js"></script>
     <script src="data.js"></script>
     <script src="core.js"></script>
     <script src="game.js"></script>
@@ -150,13 +149,13 @@
     <div id='page'>
         <div id="mid_panel">
             <header>
-                <h1 id="game-title"><span style="font-weight:bold; color:#ff0000;">Volkstag Display</span></h1>
-                <h2 id="game-author"><span style="font-weight:bold; color:#ff0d00;">Communist45</span></h2>
+                <h1 id="game-title"><span style="font-weight:bold; color:#c1121f;">Thalvion House of Assembly</span></h1>
+                <h2 id="game-author"><span style="font-weight:bold; color:#a40000; font-size: 0.6em;">Adapted from Volkstag Display by Communist45</span></h2>
                 <div id="header-links">
                     <a onclick="window.dendryUI.dendryEngine.goToScene('library');" href="#">Constitution</a>
-                    <a onclick="window.dendryUI.dendryEngine.goToScene('maps');" href="#">Maps</a>
+                    <a onclick="window.dendryUI.dendryEngine.goToScene('maps');" href="#">Regions</a>
                     <a onclick="window.dendryUI.dendryEngine.goToScene('start_menu.coalition');" href="#">Coalition Builder</a>
-                    <a onclick="window.dendryUI.dendryEngine.goToScene('start_menu');" href="#">Volkstag</a>
+                    <a onclick="window.dendryUI.dendryEngine.goToScene('start_menu');" href="#">House of Assembly</a>
                     <a onclick="window.dendryUI.dendryEngine.goToScene('library.Laws');" href="#">Laws</a>
                 </div>
             </header>
@@ -166,9 +165,8 @@
                     </div>
                     <div class="tab_container left-tabs">
                         <button class="tab_button active" id="main_tab" onclick="window.changeTab('status', 'main_tab');">Main</button>
-                        <button class="tab_button" id="provinces_tab" onclick="window.changeTab('status.provinces', 'provinces_tab');">Provinces</button>
-                        <button class="tab_button" id="military_tab" onclick="window.changeTab('status.military', 'military_tab');">Military</button>
-                        <button class="tab_button" id="forces_tab" onclick="window.dendryUI.dendryEngine.goToScene('rfa_take_over');">Civil War</button>
+                        <button class="tab_button" id="provinces_tab" onclick="window.changeTab('status.commonwealths', 'provinces_tab');">Commonwealths</button>
+                        <button class="tab_button" id="military_tab" onclick="window.changeTab('status.premiers', 'military_tab');">Premiers</button>
                     </div>
                     <div class="tab_container right-tabs">
                     </div>

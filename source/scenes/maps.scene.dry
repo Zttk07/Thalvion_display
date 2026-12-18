@@ -1,95 +1,22 @@
-title: Maps
+title: Regions
 new-page: true
 
-= Maps
+= Regions
 
-{!<img src="img/world_map.png" style="width: 100%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+Thalvion is made up of 9 commonwealths across Talasi, split into 4 general regions. Two are documented so far.
 
-- @autumnia: Autumnia
-- @europe: Europe
-- @africa: Africa
-- @asia: Asia
-- @aust: Australasia
-- @amer: America
+= The Northlands
+
+The Northlands are made up of the towns of Luxborn, BryckelWhyte, Avileskia, Adalen and North Moorhill in Flanderia (Rosaria), and the town of Ddraigrath in Sukrath. The Flanderian portion is a colder tundra with rivers to the north and south, an ocean to the northwest, and a very large lake to the south shared with Voltaria.
+
+Ddraigrath is Thalvion's northernmost claim. It is generally flat and borders a sea to the north and east.
+
+= The Trans-Mountain Region
+
+The Trans-Mountain region is made up of the cities of Chusei, Froygland and Nova-Faxemia in Aureum.
+
+
 - @Back: Back.
 
 @Back
 go-to:start_menu
-
-@autumnia
-new-page: true
-
-{!<img src="img/maps/autumnia_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/autumnia_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @europe: Europe
-- @africa: Africa
-- @asia: Asia
-- @aust: Australasia
-- @amer: America
-- @Back: Back.
-
-@europe
-new-page: true
-
-{!<img src="img/maps/europe_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/europe_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @autumnia: Autumnia
-- @africa: Africa
-- @asia: Asia
-- @aust: Australasia
-- @amer: America
-- @Back: Back.
-
-@africa
-new-page: true
-
-{!<img src="img/maps/africa_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/africa_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @autumnia: Autumnia
-- @europe: Europe
-- @asia: Asia
-- @aust: Australasia
-- @amer: America
-- @Back: Back.
-
-@asia
-new-page: true
-
-{!<img src="img/maps/asia_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/asia_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @autumnia: Autumnia
-- @europe: Europe
-- @africa: Africa
-- @aust: Australasia
-- @amer: America
-- @Back: Back.
-
-@aust
-new-page: true
-
-{!<img src="img/maps/aust_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/aust_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @autumnia: Autumnia
-- @europe: Europe
-- @africa: Africa
-- @asia: Asia
-- @amer: America
-- @Back: Back.
-
-@amer
-new-page: true
-
-{!<img src="img/maps/america_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-{!<img src="img/maps/america_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-- @autumnia: Autumnia
-- @europe: Europe
-- @africa: Africa
-- @asia: Asia
-- @aust: Australasia
-- @Back: Back.

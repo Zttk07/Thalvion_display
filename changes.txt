@@ -1,2 +1,3 @@
-V0.1:
--Nothing lol
+Thalvion version:
+- Replaced the Autumnia/Weimar data with the Thalvian House of Assembly, cabinet, commonwealths, premiers, constitution and laws.
+- Removed the civil war, paramilitary and province systems.

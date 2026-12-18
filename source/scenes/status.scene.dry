@@ -76,41 +76,37 @@ on-arrival: {!
     }, 50);
 !}
 
-= Red Autumnia (1986)
-
-{!<img src="img/flag.png" style="width: 75%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+= Federated Commonwealths of Thalvion
 
 {!<div style="display: grid; grid-template-columns: 27% 40% 27%; justify-content: center; column-gap: 6px; row-gap: 8px; align-items: start; width: 100%; margin: 0.5em auto 0 auto;">
-  <div style="grid-column: 1; grid-row: 1; text-align: center;">
-    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #912027; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Volkspräsident</div>
-    <div style="font-size: 0.75em; line-height: 1.2;">Vacant</div>
-  </div>
+  <div style="grid-column: 1; grid-row: 1;"><div style="text-align: center;">
+    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 4px solid #8a1c1c; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Emperor</div>
+    <div style="font-size: 0.75em; line-height: 1.2;">Bato</div>
+  </div></div>
   <div style="grid-column: 2; grid-row: 1 / span 2; text-align: center;">
-    <img src="img/new_emblem.png" alt="Autumnia Map" style="width: 100%; height: auto; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #000000; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.78em; font-style: italic; margin-top: 6px; line-height: 1.25;">"Wir Werden Wählen!"</div>
-    <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('cabinet');" style="display: inline-block; width: auto; min-width: 0; margin: 8px auto 0 auto; padding: 3px 12px; text-align: center; cursor: pointer; font-size: 0.85em; box-sizing: border-box;">
-      <b>Cabinet</b>
-    </button>
+    <img src="img/flag.png" alt="Flag of Thalvion" style="width: 100%; height: auto; display: block; box-sizing: border-box; border: 4px solid #000000; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <div style="font-size: 0.78em; font-style: italic; margin-top: 6px; line-height: 1.25;">Anthem: The Rose-Thorned Eagle</div>
+    <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('cabinet');" style="display: inline-block; width: auto; min-width: 0; margin: 8px auto 0 auto; padding: 3px 12px; text-align: center; cursor: pointer;"><b>Cabinet</b></button>
   </div>
-  <div style="grid-column: 3; grid-row: 1; text-align: center;">
-    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #D8B72B; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Volkskanzler</div>
-    <div style="font-size: 0.75em; line-height: 1.2;">Vacant</div>
-  </div>
-  <div style="grid-column: 1; grid-row: 2; text-align: center;">
-    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #912027; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.72em; font-weight: bold; margin-top: 3px; line-height: 1.2;">VizeVolkspräsident</div>
-    <div style="font-size: 0.68em; line-height: 1.2;">Vacant</div>
-  </div>
-  <div style="grid-column: 3; grid-row: 2; text-align: center;">
-    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #D8B72B; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.72em; font-weight: bold; margin-top: 3px; line-height: 1.2;">VizeVolkskanzler</div>
-    <div style="font-size: 0.68em; line-height: 1.2;">Vacant</div>
-  </div>
+  <div style="grid-column: 3; grid-row: 1;"><div style="text-align: center;">
+    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 4px solid #D8B72B; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Premier</div>
+    <div style="font-size: 0.75em; line-height: 1.2;">Juan the Fih</div>
+  </div></div>
+  <div style="grid-column: 1; grid-row: 2;"><div style="text-align: center;">
+    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 4px solid #8a1c1c; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Minister of War</div>
+    <div style="font-size: 0.75em; line-height: 1.2;">Vortex</div>
+  </div></div>
+  <div style="grid-column: 3; grid-row: 2;"><div style="text-align: center;">
+    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 4px solid #D8B72B; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Deputy Premier</div>
+    <div style="font-size: 0.75em; line-height: 1.2;">Gandonk</div>
+  </div></div>
 </div>!}
 
-= Balance in the Volkstag
+= Balance in the House of Assembly
 
 {!<div id="sidebar_parliament_wrapper">
   <svg id="sidebar_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>
@@ -119,186 +115,30 @@ on-arrival: {!
 
 = Elections
 
-Next Volkstag election: 28th January 2026 
+Last election: polls opened October 31, 2026 (Juan the Fih elected Premier on November 1)
 
-Next Volkspräsident election: 4th December 2026 (Delayed due to civil war)
+Next election: date to be announced. The Premier and the Assembly are elected together every three months. Campaigning opens on the 4th, with polls on the 15th-18th.
 
-@provinces
+@commonwealths
+title: Commonwealths
 
-= Provinces
+= Commonwealths
 
 {!<div style="display: flex; flex-direction: column; gap: 10px;">
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('badland');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/badland.png" alt="Badland" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Badland</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('bayer');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/bayer.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Bayer</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('daskapital');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/daskapital.png" alt="Das Kapital" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Das Kapital</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('flemland');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/flemland.png" alt="Flemland" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Flemland</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('francia');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/francia.png" alt="Francia" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Francia</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('hungry');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/hungry.png" alt="Hungry" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Hungry</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('italia');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/italia.png" alt="Italia" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Italia</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('nordpreuben');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/nordpreuben.png" alt="Nordpreußen" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Nordpreußen</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('polk');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/polk.png" alt="Polk" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Polk</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('southdaneland');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/south_daneland.png" alt="South Daneland" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>South Daneland</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('swissen');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/swissen.png" alt="Swissen" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Swissen</b></div>
-  </button>
-  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('viento');" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/provinces/viento.png" alt="Viento" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div><b>Viento</b></div>
-  </button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('illyria');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Illyria</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('roquiria');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Ro'quiria</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('sanctuaria');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Sanctuaria</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('lucredia');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Lucredia</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('elskaguard');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Elskaguard</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('flanderia');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Flanderia</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('sukrath');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Sukrath</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('aureum');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Aureum</b></button>
+  <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('uldenburgh');" style="display: block; width: 100%; padding: 8px; text-align: left; cursor: pointer;"><b>Uldenburgh</b></button>
 </div>!}
 
-@military
-title: Paramilitaries
-on-arrival: {!
-    if (window._paramilitary_data && window._paramilitary_data.length) {
-        function parseParamilitarySize(val) {
-            if (typeof val === 'number') return val;
-            if (!val) return 0;
-            var match = String(val).replace(/,/g, '').match(/(\d+(?:\.\d+)?)(?:\s*(k|thousand)\b)?/i);
-            if (!match) return 0;
-            var num = parseFloat(match[1]);
-            if (match[2]) num *= 1000;
-            return num;
-        }
+@premiers
+title: Premiers
 
-        window._paramilitary_data.sort(function(a, b) {
-            var diff = parseParamilitarySize(b.size) - parseParamilitarySize(a.size);
-            if (diff !== 0) return diff;
-            return (a.name || '').localeCompare(b.name || '');
-        });
+= Premierships
 
-    }
-
-    setTimeout(function() {
-        var els = document.querySelectorAll('#paramilitary_table_container');
-        var tableContainer = els[els.length - 1];
-        if (tableContainer && window._paramilitary_data) {
-            var html = '<table style="font-size: 0.78em; line-height: 1.2; border-collapse: collapse; text-align: left;">';
-            html += '<tr>' +
-                    '<th style="text-align: left; padding: 2px 8px 4px 0;">Name</th>' +
-                    '<th style="text-align: left; padding: 2px 8px 4px 0;">Size</th>' +
-                    '<th style="text-align: left; padding: 2px 8px 4px 0;">Loyalty</th>' +
-                    '<th style="text-align: left; padding: 2px 0 4px 0;">Militancy</th>' +
-                    '</tr>';
-            window._paramilitary_data.forEach(function(p) {
-                html += '<tr>';
-                html += '<td style="text-align: left; vertical-align: top; padding: 2px 8px 2px 0; white-space: nowrap;">' +
-                        (p.hex ? '<span style="display: inline-block; width: 8px; height: 8px; background-color: ' + p.hex + '; border: 1px solid var(--border-color); margin-right: 4px; vertical-align: middle;"></span>' : '') +
-                        p.shortname + '</td>';
-                html += '<td style="text-align: left; vertical-align: top; padding: 2px 8px 2px 0; white-space: nowrap;">' + p.size + '</td>';
-                html += '<td style="text-align: left; vertical-align: top; padding: 2px 8px 2px 0; min-width: 90px;">' + p.loyalty + '</td>';
-                html += '<td style="text-align: left; vertical-align: top; padding: 2px 0; white-space: nowrap;">' + p.militancy + '</td>';
-                html += '</tr>';
-            });
-            html += '</table>';
-            tableContainer.innerHTML = window.displayText ? window.displayText(html) : html;
-        }
-    }, 50);
-!}
-
-= Paramilitaries
-
-**PRE WAR NUMBERS**
-
-<div id="paramilitary_table_container" style="width: 100%; max-height: 320px; overflow: auto;"></div>
-
-= Autumnswehr(Armed Forces)
-
-{!<img src="Autumnswehr.webp" style="width: 95%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
-
-
-Strength: 500,000 
-
-Technology: Mid level
-
-Morale: In the gutter
-
-
-@forces
-title: Revolt Factions
-on-display: {!
-    setTimeout(function() {
-        var panels = document.querySelectorAll('#revolt_factions_panel');
-        var panel = panels[panels.length - 1];
-        if (!panel) return;
-
-        var sides = Q.revolt_sides || {};
-        var rfa = [];
-        var loyalist = [];
-        var neutral = [];
-
-        Object.keys(sides).forEach(function(name) {
-            var side = String(sides[name] || '').trim().toLowerCase();
-            if (side === 'rfa') rfa.push(name);
-            else if (side === 'loyalist') loyalist.push(name);
-            else if (side === 'neutral') neutral.push(name);
-        });
-
-        var tableStyle = 'width: 100%; max-width: 500px; margin: 0 auto 20px auto; border-collapse: collapse;';
-        var cellStyle = 'text-align: center; padding: 6px; border: 1px solid #888;';
-
-        var html = '<table style="' + tableStyle + '">';
-        html += '<tr>' +
-                '<th style="width: 50%; ' + cellStyle + ' color: #d7231e;">RFA</th>' +
-                '<th style="width: 50%; ' + cellStyle + ' color: #1e5fd7;">Loyalists</th>' +
-                '</tr>';
-
-        var maxRows = Math.max(rfa.length, loyalist.length, 1);
-        for (var i = 0; i < maxRows; i++) {
-            html += '<tr>' +
-                    '<td style="' + cellStyle + '">' + (rfa[i] || '') + '</td>' +
-                    '<td style="' + cellStyle + '">' + (loyalist[i] || '') + '</td>' +
-                    '</tr>';
-        }
-        html += '</table>';
-
-        html += '<table style="' + tableStyle + '">';
-        html += '<tr><th style="' + cellStyle + ' color: #2e9e4f;">Neutralists</th></tr>';
-
-        if (!neutral.length) {
-            html += '<tr><td style="' + cellStyle + '">None</td></tr>';
-        } else {
-            neutral.forEach(function(name) {
-                html += '<tr><td style="' + cellStyle + '">' + name + '</td></tr>';
-            });
-        }
-        html += '</table>';
-
-        panel.innerHTML = window.displayText ? window.displayText(html) : html;
-    }, 50);
-!}
-
-= Civil War Factions
-
-{!<div id="revolt_factions_panel"></div>!}
+{!<table style="font-size: 0.8em; line-height: 1.25; border-collapse: collapse; text-align: left;"><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Morrisons</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Jan 2025 - Apr 2025</td><td style="padding: 3px 0;">First Premier of Thalvion</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Sir Spuddy</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Apr 2025 - Jul 2025</td><td style="padding: 3px 0;">Abdicated as King of Dardhani on taking office</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>FMRG</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Jul 2025 - Oct 2025</td><td style="padding: 3px 0;">Coy Amendment; Asteria War</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>FMRG</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Oct 2025 - Jan 2026</td><td style="padding: 3px 0;">Flanderia and Sukrath join; Bato crowned Emperor</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Morrisons</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Jan 2026 - Apr 2026</td><td style="padding: 3px 0;">Liberation of Rema; Uldenburgh joins</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Askisk</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Apr 2026 - Jul 2026</td><td style="padding: 3px 0;">Balasi War; Talasi Summit</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Zttk</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Jul 2026 - Oct 2026</td><td style="padding: 3px 0;">Imperial Wedding; Brukel joins briefly</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Morrisons (interim)</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Oct 2026 - Nov 2026</td><td style="padding: 3px 0;">Iloshen War; shortest premiership</td></tr><tr><td style="padding: 3px 10px 3px 0; white-space: nowrap;"><b>Juan the Fih</b></td><td style="padding: 3px 10px 3px 0; white-space: nowrap;">Nov 2026 - present</td><td style="padding: 3px 0;">Elected November 1, 2026</td></tr></table>!}
