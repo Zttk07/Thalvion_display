@@ -14,12 +14,18 @@ on-arrival:{!
     // delegates: how many MPs from the party vote as a bloc (0 = default 1)
     // ------------------------------------------------------------------
     window._parliament_data = [
-        { id: 'blues', acronym: 'Blues', name: 'The Blues', ideology: 'Unspecified', hex: '#2F6FDE', seats: 4, position: 'Toleration', delegates: 0,
-          members: ['Xgames', 'Zttk', 'Soyuz', 'James'] },
-        { id: 'greens', acronym: 'Greens', name: 'The Greens', ideology: 'Green politics', hex: '#2E9E4F', seats: 2, position: 'Toleration', delegates: 0,
-          members: ['Itto', 'Bjoern'] },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'No party', hex: '#808080', seats: 3, position: 'Toleration', delegates: 0,
-          members: ['Juan', 'Peter', 'Yellowdog'] }
+        { id: 'ffp', acronym: 'FFP', name: 'Faxemian Freedom Party', ideology: 'Conservatism', hex: '#2F6FDE', seats: 0, position: 'Toleration', delegates: 0,
+          members: ['Xgames', 'James'] },
+        { id: 'lpu', acronym: 'LPU', name: 'Liberal Prosperity Union', ideology: 'Liberalism', hex: '#fff128', seats: 1, position: 'Government', delegates: 0,
+          members: ['Zttk'] },
+        { id: 'mlc', acronym: 'MLC', name: 'Moshatin Liberation Council', ideology: 'Moshatin Rights', hex: '#a0a0a0', seats: 2, position: 'Government', delegates: 0,
+          members: ['Soyuz', 'Xduncool'] },
+        { id: 'greens', acronym: 'Greens', name: 'The Greens', ideology: 'Green politics', hex: '#2E9E4F', seats: 4, position: 'Government', delegates: 0,
+          members: ['Morrisons', 'Dra', 'Bjoern', 'Gandonk'] },
+        { id: 'sha', acronym: 'SHA', name: 'Socialist Homeland Association', ideology: 'Social Democracy', hex: '#bf0000', seats: 0, position: 'Opposition', delegates: 0,
+          members: ['Demol'] },
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'No party', hex: '#808080', seats: 2, position: 'Toleration', delegates: 0,
+          members: ['Juan', 'Coyote'] }
     ];
 
     if (window._parliament_data && window._parliament_data.length) {
