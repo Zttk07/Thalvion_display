@@ -13,9 +13,13 @@ Thalvion's relations with other nations, as listed by Emperor Bato on November 1
 .relations .rel-continent { background: var(--card-bg-color); font-size: 1.05em; }
 .relations .rel-name { font-weight: bold; }
 .relations .rel-none { font-style: italic; opacity: 0.7; }
-.rel-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; color: #fff; font-size: 0.85em; white-space: nowrap; }
-.rel-allied { background: #2F6FDE; } .rel-friendly { background: #2E9E4F; }
-.rel-neutral { background: #D8B72B; color: #222; } .rel-enemy { background: #B3202A; } .rel-none { background: #777; }
+.rel-badge { display: inline-block; margin-right: 10px; white-space: nowrap; font-weight: bold; }
+.rel-badge::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; border: 1px solid var(--border-color); vertical-align: middle; }
+.rel-badge.rel-allied::before { background: #2F6FDE; }
+.rel-badge.rel-friendly::before { background: #2E9E4F; }
+.rel-badge.rel-neutral::before { background: #D8B72B; }
+.rel-badge.rel-enemy::before { background: #B3202A; }
+.rel-badge.rel-none::before { background: #777777; }
 .rel-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 6px; border: 1px solid var(--card-border-color); border-radius: 4px; font-size: 0.85em; white-space: nowrap; }
 .rel-sign { border-color: #B3202A; }
 </style>
