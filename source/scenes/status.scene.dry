@@ -133,7 +133,7 @@ title: Commonwealths
     <img src="img/commonwealths/rosaria.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <b>Ro'quiria</b></button>
   <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('sanctuaria');"  style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/commonwealths/sanctuaria.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/commonwealths/Sanctuaria.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <b>Sanctuaria</b></button>
   <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('lucredia');"  style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
     <img src="img/commonwealths/lucredia.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
@@ -145,7 +145,7 @@ title: Commonwealths
     <img src="img/commonwealths/aureum.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <b>Aureum</b></button>
   <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('uldenburgh');"  style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
-    <img src="img/commonwealths/uldenburgh.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/commonwealths/uldenburg.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <b>Uldenburgh</b></button>
   <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('fenipha');"  style="display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 6px; text-align: left; cursor: pointer; font-size: 1em; box-sizing: border-box;">
       <img src="img/commonwealths/fenipha.png" alt="Bayer" style="height: 60px; width: auto; flex-shrink: 0; display: block; box-sizing: border-box; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
