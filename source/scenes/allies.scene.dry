@@ -5,7 +5,7 @@ new-page: true
 
 Thalvion's relations with other nations, as listed by Emperor Bato on November 19, 2026.
 
-{! <b>Relations:</b> Allied</span> Friendly</span> Neutral</span> Enemy</span><br><b>Agreements:</b> 📜 NAP, 🛡️ MDP, ⚔️ Full Alliance, 📗 Open borders, 💰 Economic agreement, 🏛️ Cultural ties, ⭐ Vassal of Thalvion<br><b>Aggressive signs:</b> 💢 Tensions, ♨️ Threat of war, 🔥 At war, 💔 Broken pacts, 📛 Travel ban !}
+{! <b>Relations:</b> Allied;</span> Friendly;</span> Neutral;</span> Enemy.</span><br><b>Agreements:</b> 📜 NAP, 🛡️ MDP, ⚔️ Full Alliance, 📗 Open borders, 💰 Economic agreement, 🏛️ Cultural ties, ⭐ Vassal of Thalvion<br><b>Aggressive signs:</b> 💢 Tensions, ♨️ Threat of war, 🔥 At war, 💔 Broken pacts, 📛 Travel ban !}
 
 {! <style>
 .relations { width: 100%; border-collapse: collapse; font-size: 0.9em; line-height: 1.4; margin: 0.5em 0 1em 0; }
