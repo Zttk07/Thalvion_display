@@ -5,7 +5,7 @@ new-page: true
 
 Thalvion's relations with other nations, as listed by Emperor Bato on November 19, 2026.
 
-{! <b>Relations:</b> <span class="rel-badge rel-allied">Allied</span> <span class="rel-badge rel-friendly">Friendly</span> <span class="rel-badge rel-neutral">Neutral</span> <span class="rel-badge rel-enemy">Enemy</span><br><b>Agreements:</b> 📜 NAP, 🛡️ MDP, ⚔️ Full Alliance, 📗 Open borders, 💰 Economic agreement, 🏛️ Cultural ties, ⭐ Vassal of Thalvion<br><b>Aggressive signs:</b> 💢 Tensions, ♨️ Threat of war, 🔥 At war, 💔 Broken pacts, 📛 Travel ban !}
+{! <b>Relations:</b> Allied</span> <span class="rel-badge rel-friendly">Friendly</span> <span class="rel-badge rel-neutral">Neutral</span> <span class="rel-badge rel-enemy">Enemy</span><br><b>Agreements:</b> 📜 NAP, 🛡️ MDP, ⚔️ Full Alliance, 📗 Open borders, 💰 Economic agreement, 🏛️ Cultural ties, ⭐ Vassal of Thalvion<br><b>Aggressive signs:</b> 💢 Tensions, ♨️ Threat of war, 🔥 At war, 💔 Broken pacts, 📛 Travel ban !}
 
 {! <style>
 .relations { width: 100%; border-collapse: collapse; font-size: 0.9em; line-height: 1.4; margin: 0.5em 0 1em 0; }
@@ -15,32 +15,27 @@ Thalvion's relations with other nations, as listed by Emperor Bato on November 1
 .relations .rel-none { font-style: italic; opacity: 0.7; }
 .rel-badge { display: inline-block; margin-right: 10px; white-space: nowrap; font-weight: bold; }
 .rel-badge::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; border: 1px solid var(--border-color); vertical-align: middle; }
-.rel-badge.rel-allied::before { background: #2F6FDE; }
-.rel-badge.rel-friendly::before { background: #2E9E4F; }
-.rel-badge.rel-neutral::before { background: #D8B72B; }
-.rel-badge.rel-enemy::before { background: #B3202A; }
-.rel-badge.rel-none::before { background: #777777; }
 .rel-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 6px; border: 1px solid var(--card-border-color); border-radius: 4px; font-size: 0.85em; white-space: nowrap; }
 .rel-sign { border-color: #B3202A; }
 </style>
 <table class="relations">
 <tr><th colspan="3" class="rel-continent">Talasi</th></tr>
-<tr><td class="rel-name">Stellari Continuum</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
-<tr><td class="rel-name">The Holy Kingdom of Staslov</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
-<tr><td class="rel-name">The Empire of Yimmu-Audal</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
-<tr><td class="rel-name">The Kingdom of Meyitzipan</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⭐ Vassal of Thalvion</span></td></tr>
-<tr><td class="rel-name">The Archduchy of Astoria</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
-<tr><td class="rel-name">Carota</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">Stellari Continuum</td><td>Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">The Holy Kingdom of Staslov</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">The Empire of Yimmu-Audal</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
+<tr><td class="rel-name">The Kingdom of Meyitzipan</td><td>Allied</span></td><td><span class="rel-tag">⭐ Vassal of Thalvion</span></td></tr>
+<tr><td class="rel-name">The Archduchy of Astoria</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
+<tr><td class="rel-name">Carota</td><td>Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
 <tr><th colspan="3" class="rel-continent">Cathramis</th></tr>
-<tr><td class="rel-name">The High Chiefdom of Las Vides</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
-<tr><td class="rel-name">Uzkaria</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">📜 NAP</span></td></tr>
+<tr><td class="rel-name">The High Chiefdom of Las Vides</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
+<tr><td class="rel-name">Uzkaria</td><td>Allied</span></td><td><span class="rel-tag">📜 NAP</span></td></tr>
 <tr><th colspan="3" class="rel-continent">Halinn</th></tr>
 <tr><td class="rel-name">The Crusador Empire</td><td><span class="rel-badge rel-neutral">Neutral</span></td><td><span class="rel-tag rel-sign">💔 Broken pacts</span> <span class="rel-tag rel-sign">💢 Tensions</span></td></tr>
-<tr><td class="rel-name">The Kingdom of Corlin</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
+<tr><td class="rel-name">The Kingdom of Corlin</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
 <tr><th colspan="3" class="rel-continent">Iristoya</th></tr>
-<tr><td class="rel-name">Strategosia</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">🛡️ MDP</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
-<tr><td class="rel-name">The Valdic Union</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
-<tr><td class="rel-name">Tosche</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">Strategosia</td><td>Allied</span></td><td><span class="rel-tag">🛡️ MDP</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
+<tr><td class="rel-name">The Valdic Union</td><td>Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">Tosche</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
 <tr><th colspan="3" class="rel-continent">TanRagh</th></tr>
 <tr><td colspan="3" class="rel-none">No relations listed</td></tr>
 <tr><th colspan="3" class="rel-continent">Rozakko'ra</th></tr>
@@ -49,12 +44,12 @@ Thalvion's relations with other nations, as listed by Emperor Bato on November 1
 <tr><td class="rel-name">The Eternal Bardonian Empire</td><td><span class="rel-badge rel-neutral">Neutral</span></td><td><span class="rel-tag rel-sign">💔 Broken pacts</span></td></tr>
 <tr><th colspan="3" class="rel-continent">Kejafros</th></tr>
 <tr><td class="rel-name">Serene Republic of Testificas</td><td><span class="rel-badge rel-friendly">Friendly</span></td><td></td></tr>
-<tr><td class="rel-name">Grenia</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">🏛️ Cultural ties</span></td></tr>
-<tr><td class="rel-name">Beloslavia</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
+<tr><td class="rel-name">Grenia</td><td>Allied</span></td><td><span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">🏛️ Cultural ties</span></td></tr>
+<tr><td class="rel-name">Beloslavia</td><td>Allied</span></td><td><span class="rel-tag">⚔️ Full Alliance</span></td></tr>
 <tr><th colspan="3" class="rel-continent">Tiberia</th></tr>
-<tr><td class="rel-name">The Commonwealth of Braventhia</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">📜 NAP</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
-<tr><td class="rel-name">The Empire of Aerenai</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">📜 NAP</span> <span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
-<tr><td class="rel-name">The Federal Republic of Arkonia</td><td><span class="rel-badge rel-allied">Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">The Commonwealth of Braventhia</td><td>Allied</span></td><td><span class="rel-tag">📜 NAP</span> <span class="rel-tag">🛡️ MDP</span></td></tr>
+<tr><td class="rel-name">The Empire of Aerenai</td><td>Allied</span></td><td><span class="rel-tag">📜 NAP</span> <span class="rel-tag">⚔️ Full Alliance</span> <span class="rel-tag">🏛️ Cultural ties</span> <span class="rel-tag">💰 Economic agreement</span> <span class="rel-tag">📗 Open borders</span></td></tr>
+<tr><td class="rel-name">The Federal Republic of Arkonia</td><td>Allied</span></td><td><span class="rel-tag">🛡️ MDP</span></td></tr>
 </table> !}
 
 - @Back: Back.
