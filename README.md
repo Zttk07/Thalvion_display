@@ -16,7 +16,6 @@ It shows the House of Assembly, a motion vote calculator, a coalition builder, t
 | Regions | `source/scenes/maps.scene.dry` |
 | Right-hand "The Nation" panel | `source/scenes/status_right.scene.dry` |
 
-The assembly shown is the one elected on 17 July 2026. Positions (Government, Toleration, Opposition) are all set to Toleration until you decide them. The flag was cropped from the Thalvion wiki page, so replace `out/html/img/flag.png` with a full-resolution copy if you have one.
 
 ## Building
 
