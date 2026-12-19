@@ -20,12 +20,12 @@ on-arrival:{!
           members: ['Zttk'] },
         { id: 'mlc', acronym: 'MLC', name: 'Moshatin Liberation Council', ideology: 'Moshatin Rights', hex: '#d2d4d3', seats: 2, position: 'Government', delegates: 0,
           members: ['Soyuz', 'Xduncool'] },
-        { id: 'greens', acronym: 'Greens', name: 'The Greens', ideology: 'Green politics', hex: '#2E9E4F', seats: 4, position: 'Government', delegates: 0,
-          members: ['Morrisons', 'Dra', 'Bjoern', 'Gandonk'] },
+        { id: 'greens', acronym: 'Greens', name: 'The Greens', ideology: 'Green politics', hex: '#2E9E4F', seats: 5, position: 'Government', delegates: 0,
+          members: ['Morrisons', 'Dra', 'Bjoern', 'Gandonk', 'Coyote'] },
         { id: 'sha', acronym: 'SHA', name: 'Socialist Homeland Association', ideology: 'Social Democracy', hex: '#bf0000', seats: 1, position: 'Opposition', delegates: 0,
           members: ['Demol'] },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'No party', hex: '#808080', seats: 8, position: 'Toleration', delegates: 0,
-          members: ['Juan', 'Coyote', 'Caesar', 'Teslaf', 'Zeringio', 'Vic', 'Tactical', 'Mr.Glitch' ] }
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'No party', hex: '#808080', seats: 7, position: 'Toleration', delegates: 0,
+          members: ['Juan', 'Caesar', 'Teslaf', 'Zeringio', 'Vic', 'Tactical', 'Mr.Glitch' ] }
     ];
 
     if (window._parliament_data && window._parliament_data.length) {
