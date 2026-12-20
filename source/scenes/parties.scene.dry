@@ -1,0 +1,16 @@
+title: Parties
+new-page: true
+
+= Parties
+
+A list of all the parties from political position left to right
+
+- @SHA: SHA.
+- @Greens: Greens.
+- @MLC: MLC.
+- @LPU: LPU.
+- @FFP: FFP.
+- @Back: Back.
+
+@Back
+go-to:start_menu
