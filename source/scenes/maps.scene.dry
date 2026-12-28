@@ -1,21 +1,9 @@
-title: Regions
+title: Map
 new-page: true
 
-= Regions
+= Map
 
-Thalvion is made up of 9 commonwealths across Talasi, split into 4 general regions. Two are documented so far.
-
-= The Northlands
-
-The Northlands are made up of the towns of Luxborn, BryckelWhyte, Avileskia, Adalen and North Moorhill in Flanderia (Rosaria), and the town of Ddraigrath in Sukrath. The Flanderian portion is a colder tundra with rivers to the north and south, an ocean to the northwest, and a very large lake to the south shared with Voltaria.
-
-Ddraigrath is Thalvion's northernmost claim. It is generally flat and borders a sea to the north and east.
-
-= The Trans-Mountain Region
-
-The Trans-Mountain region is made up of the cities of Chusei, Froygland and Nova-Faxemia in Aureum.
-
-
+{! <img src="img/map.png" alt="map" style="max-width: 100%; height: auto; display: block; margin: 0 auto;"> !}
 - @Back: Back.
 
 @Back

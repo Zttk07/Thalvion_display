@@ -1128,3 +1128,10 @@ body.elections-active #election-banner {
                 0 1px 8px rgba(216, 183, 43, 0.45);
   }
 }
+body {
+  background-image: url("img/map.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
