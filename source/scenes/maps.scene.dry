@@ -4,6 +4,7 @@ new-page: true
 = Map
 
 {! <img src="img/map.png" alt="map" style="max-width: 100%; height: auto; display: block; margin: 0 auto;"> !}
+
 - @Back: Back.
 
 @Back
