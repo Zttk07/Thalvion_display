@@ -323,7 +323,7 @@ on-display: {!
     setTimeout(function() {
         var svg = document.getElementById('cw_map');
         if (!svg) return;
-        var out = '<rect x="0" y="0" width="2340" height="2187" fill="#14172b"/><image href="img/world_map.jpg" x="0" y="0" width="2340" height="2187" preserveAspectRatio="none"/><rect x="0" y="0" width="2340" height="2187" fill="#000" fill-opacity="0.35"/>';
+        var out = '<rect x="0" y="0" width="2187" height="2187" fill="#14172b"/><image href="img/maprp.png" x="0" y="0" width="2340" height="2187" preserveAspectRatio="none"/><rect x="0" y="0" width="2187" height="2187" fill="#000" fill-opacity="0.35"/>';
         FRAMES.forEach(function(f) {
             out += '<rect x="' + f[0] + '" y="' + f[1] + '" width="' + (f[2] - f[0]) + '" height="' + (f[3] - f[1]) + '" fill="#1c2040" stroke="#000" stroke-width="6"/>';
             out += '<text x="' + ((f[0] + f[2]) / 2) + '" y="' + (f[3] + 40) + '" text-anchor="middle" font-size="32" fill="#c9c5b8">' + esc(f[4]) + '</text>';
